@@ -1,0 +1,2 @@
+# Proofdrop
+Sybil-resistant airdrops
